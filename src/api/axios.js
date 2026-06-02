@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-    baseURL: 'http://localhost:5001/api'
+    baseURL: 'https://backend-etica.vercel.app/api'
 });
 
 // Interceptor para agregar token
